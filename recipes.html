@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Recipes – Chakh लो | 100% Pure Veg</title>
+  <meta name="description" content="Step-by-step pure vegetarian recipes for Samosa, Litti, Thekua, and Nimki on Chakh लो." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Righteous&family=Nunito:wght@400;600;700;800&family=Dancing+Script:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar scrolled" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">Chakh <span>लो</span> 🍛</a>
+      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Explore Foods</a></li>
+        <li><a href="recipes.html" class="active">Recipes</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><div class="nav-search"><input type="text" placeholder="Search snacks..." id="navSearchInput" /><button onclick="handleNavSearch()">🔍</button></div></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="page-hero" data-emoji="📖">
+    <div class="container">
+      <h1>Our <span>Recipes</span></h1>
+      <p>100% Pure Veg — step-by-step guides to recreate authentic Mithila snacks at home.</p>
+    </div>
+  </section>
+
+  <!-- Veg Notice Bar -->
+  <div style="background: linear-gradient(135deg, #0d5e1e, #1a8a30); padding: 16px 24px; text-align: center;">
+    <div style="max-width: 1280px; margin: 0 auto; display: flex; align-items: center; justify-content: center; gap: 24px; flex-wrap: wrap;">
+      <span style="color: #86efac; font-weight: 800; font-size: 0.9rem; display: flex; align-items: center; gap: 6px;"><span style="width:14px;height:14px;background:#4ade80;border-radius:50%;border:2px solid white;display:inline-block;"></span> 100% Pure Veg</span>
+      <span style="color: rgba(255,255,255,0.6);">|</span>
+      <span style="color: white; font-weight: 700; font-size: 0.9rem;">🫙 Only Pure Desi Ghee</span>
+      <span style="color: rgba(255,255,255,0.6);">|</span>
+      <span style="color: #fca5a5; font-weight: 700; font-size: 0.9rem;">❌ No Refined Oil &nbsp;|&nbsp; ❌ No Palm Oil &nbsp;|&nbsp; ❌ No Dalda &nbsp;|&nbsp; ❌ No Vanaspati</span>
+    </div>
+  </div>
+
+  <section class="recipes-section">
+    <div class="container">
+      <div class="recipe-grid">
+
+        <!-- Samosa Recipe -->
+        <div class="recipe-card reveal" id="samosa">
+          <div class="recipe-card-img">
+            <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600&q=80" alt="Aloo Samosa" loading="lazy"/>
+            <div class="recipe-overlay">
+              <h3>Aloo Samosa</h3>
+              <div class="recipe-meta"><span>⭐ 4.9</span><span>🕐 40 min</span><span>🍽️ 6 pieces</span></div>
+            </div>
+          </div>
+          <div class="recipe-body">
+            <p>The iconic crispy samosa with spiced aloo filling. Serve with Kaale Chole, Matar Chole, or Aloo Chutney.</p>
+            <div class="recipe-info">
+              <div class="recipe-info-item"><span>Prep Time</span><strong>20 min</strong></div>
+              <div class="recipe-info-item"><span>Cook Time</span><strong>20 min</strong></div>
+              <div class="recipe-info-item"><span>Serves</span><strong>6</strong></div>
+              <div class="recipe-info-item"><span>Type</span><strong>🌿 Pure Veg</strong></div>
+            </div>
+            <div class="recipe-steps">
+              <h4>Steps:</h4>
+              <ol>
+                <li>Prepare the dough with maida, salt, and water. Rest for 20 minutes.</li>
+                <li>Boil and mash potatoes. Mix with cumin, coriander, green chilli, and garam masala.</li>
+                <li>Roll out dough into thin circles, cut in half and form cones.</li>
+                <li>Fill each cone with potato mixture and seal the edges.</li>
+                <li>Deep fry in Pure Desi Ghee on medium heat until golden and crispy.</li>
+                <li>Serve hot with your choice of chole or chutney.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+
+        <!-- Paneer Samosa Recipe -->
+        <div class="recipe-card reveal" id="paneersam">
+          <div class="recipe-card-img">
+            <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600&q=80" alt="Paneer Samosa" loading="lazy"/>
+            <div class="recipe-overlay">
+              <h3>Paneer Samosa</h3>
+              <div class="recipe-meta"><span>⭐ 4.8</span><span>🕐 35 min</span><span>🍽️ 6 pieces</span></div>
+            </div>
+          </div>
+          <div class="recipe-body">
+            <p>Crispy samosa shells filled with richly spiced fresh paneer. A delightful vegetarian favourite.</p>
+            <div class="recipe-info">
+              <div class="recipe-info-item"><span>Prep Time</span><strong>15 min</strong></div>
+              <div class="recipe-info-item"><span>Cook Time</span><strong>20 min</strong></div>
+              <div class="recipe-info-item"><span>Serves</span><strong>6</strong></div>
+              <div class="recipe-info-item"><span>Type</span><strong>🌿 Pure Veg</strong></div>
+            </div>
+            <div class="recipe-steps">
+              <h4>Steps:</h4>
+              <ol>
+                <li>Prepare samosa dough as usual with maida and rest for 20 minutes.</li>
+                <li>Crumble paneer and sauté with onion, green chilli, garam masala, and coriander leaves.</li>
+                <li>Roll dough, form cones, and fill with paneer mixture.</li>
+                <li>Seal edges firmly and deep fry in Pure Desi Ghee until golden.</li>
+                <li>Serve hot with mint chutney.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+
+        <!-- Litti Chokha Recipe -->
+        <div class="recipe-card reveal" id="litti">
+          <div class="recipe-card-img">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&q=80" alt="Litti Chokha" loading="lazy"/>
+            <div class="recipe-overlay">
+              <h3>Litti Chokha</h3>
+              <div class="recipe-meta"><span>⭐ 5.0</span><span>🕐 60 min</span><span>🍽️ 4 servings</span></div>
+            </div>
+          </div>
+          <div class="recipe-body">
+            <p>Authentic Bihari Litti Chokha — stuffed aata balls baked on fire, dipped in pure ghee, with smoky chokha.</p>
+            <div class="recipe-info">
+              <div class="recipe-info-item"><span>Prep Time</span><strong>30 min</strong></div>
+              <div class="recipe-info-item"><span>Cook Time</span><strong>30 min</strong></div>
+              <div class="recipe-info-item"><span>Serves</span><strong>4</strong></div>
+              <div class="recipe-info-item"><span>Type</span><strong>🌿 Pure Veg</strong></div>
+            </div>
+            <div class="recipe-steps">
+              <h4>Steps:</h4>
+              <ol>
+                <li>Knead whole wheat aata (atta) dough until smooth and pliable.</li>
+                <li>Prepare sattu filling: mix sattu with mustard oil, ajwain, onion, green chilli, salt, and lemon juice.</li>
+                <li>Stuff each dough ball with sattu mixture and seal tightly.</li>
+                <li>Bake on open charcoal fire or in oven at 200°C until charred and cooked through.</li>
+                <li>Dip hot littis in pure Desi Ghee for authentic flavour.</li>
+                <li>For chokha: roast and mash brinjal and tomatoes with mustard oil, green chilli, and salt.</li>
+                <li>Serve with chokha, green chutney, and sliced onions.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+
+        <!-- Gur Thekua Recipe -->
+        <div class="recipe-card reveal" id="thekua">
+          <div class="recipe-card-img">
+            <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=600&q=80" alt="Gur Thekua" loading="lazy"/>
+            <div class="recipe-overlay">
+              <h3>Gur Thekua</h3>
+              <div class="recipe-meta"><span>⭐ 4.9</span><span>🕐 45 min</span><span>🍽️ 20 pieces</span></div>
+            </div>
+          </div>
+          <div class="recipe-body">
+            <p>Traditional Mithila sweet snack — whole wheat flour and jaggery shaped into beautiful patterns and fried.</p>
+            <div class="recipe-info">
+              <div class="recipe-info-item"><span>Prep Time</span><strong>20 min</strong></div>
+              <div class="recipe-info-item"><span>Cook Time</span><strong>25 min</strong></div>
+              <div class="recipe-info-item"><span>Makes</span><strong>~20 pcs</strong></div>
+              <div class="recipe-info-item"><span>Type</span><strong>🌿 Pure Veg</strong></div>
+            </div>
+            <div class="recipe-steps">
+              <h4>Steps:</h4>
+              <ol>
+                <li>Melt jaggery (gur) in warm water to make a syrup. Strain if needed.</li>
+                <li>Mix whole wheat flour with fennel seeds and cardamom powder.</li>
+                <li>Gradually add gur syrup to the flour and knead into a firm dough. Do not add water.</li>
+                <li>Shape dough into round or oval thekuas using a traditional mould or press flat with a fork.</li>
+                <li>Deep fry in Pure Desi Ghee on low-medium heat until deep golden and crispy.</li>
+                <li>Cool completely before storing. They last for several days.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+
+        <!-- Nimki Recipe -->
+        <div class="recipe-card reveal" id="nimki">
+          <div class="recipe-card-img">
+            <img src="https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=600&q=80" alt="Nimki" loading="lazy"/>
+            <div class="recipe-overlay">
+              <h3>Maida Nimki</h3>
+              <div class="recipe-meta"><span>⭐ 4.7</span><span>🕐 30 min</span><span>🍽️ 30 pieces</span></div>
+            </div>
+          </div>
+          <div class="recipe-body">
+            <p>Crispy, flaky, salted namkeen made from maida. Perfect for snacking or serving with chai.</p>
+            <div class="recipe-info">
+              <div class="recipe-info-item"><span>Prep Time</span><strong>15 min</strong></div>
+              <div class="recipe-info-item"><span>Cook Time</span><strong>15 min</strong></div>
+              <div class="recipe-info-item"><span>Makes</span><strong>~30 pcs</strong></div>
+              <div class="recipe-info-item"><span>Type</span><strong>🌿 Pure Veg</strong></div>
+            </div>
+            <div class="recipe-steps">
+              <h4>Steps:</h4>
+              <ol>
+                <li>Mix maida with ajwain (carom seeds), black pepper, salt, and a pinch of kalonji.</li>
+                <li>Add melted Desi Ghee (moyan) and rub into the flour until crumbly.</li>
+                <li>Gradually add cold water and knead into a stiff dough. Rest for 10 minutes.</li>
+                <li>Roll out thin and cut into diamond or square shapes.</li>
+                <li>Deep fry in Pure Desi Ghee on medium-low heat until crispy and light golden.</li>
+                <li>Cool and store in an airtight container.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+
+        <!-- Aata Nimki Recipe -->
+        <div class="recipe-card reveal" id="aatanimki">
+          <div class="recipe-card-img">
+            <img src="https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=600&q=80" alt="Aata Nimki" loading="lazy"/>
+            <div class="recipe-overlay">
+              <h3>Aata Nimki</h3>
+              <div class="recipe-meta"><span>⭐ 4.7</span><span>🕐 30 min</span><span>🍽️ 30 pieces</span></div>
+            </div>
+          </div>
+          <div class="recipe-body">
+            <p>Wholesome namkeen made with whole wheat flour — crunchier, nuttier, and a healthier choice.</p>
+            <div class="recipe-info">
+              <div class="recipe-info-item"><span>Prep Time</span><strong>15 min</strong></div>
+              <div class="recipe-info-item"><span>Cook Time</span><strong>15 min</strong></div>
+              <div class="recipe-info-item"><span>Makes</span><strong>~30 pcs</strong></div>
+              <div class="recipe-info-item"><span>Type</span><strong>🌿 Pure Veg</strong></div>
+            </div>
+            <div class="recipe-steps">
+              <h4>Steps:</h4>
+              <ol>
+                <li>Mix whole wheat aata with ajwain, salt, black pepper, and kalonji seeds.</li>
+                <li>Rub in Desi Ghee until mixture is crumbly and well-coated.</li>
+                <li>Add cold water gradually and knead into a stiff dough. Rest for 10 minutes.</li>
+                <li>Roll thin and cut into desired shapes.</li>
+                <li>Deep fry in Pure Desi Ghee on medium heat until golden and crisp throughout.</li>
+                <li>Allow to cool fully before storing in airtight containers.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">Chakh <span>लो</span> 🍛</a>
+          <p>100% Pure Vegetarian food from Mithila — cooked in pure Desi Ghee. No refined oil. No shortcuts.</p>
+          <div class="social-links">
+            <a href="#" class="social-btn">📸</a><a href="#" class="social-btn">👍</a><a href="#" class="social-btn">▶️</a><a href="#" class="social-btn">🐦</a>
+          </div>
+        </div>
+        <div class="footer-links"><h4>Explore</h4><ul><li><a href="index.html">Home</a></li><li><a href="menu.html">All Foods</a></li><li><a href="recipes.html">Recipes</a></li><li><a href="blog.html">Food Blog</a></li></ul></div>
+        <div class="footer-links"><h4>Categories</h4><ul><li><a href="menu.html?cat=samosa">🫔 Samosa</a></li><li><a href="menu.html?cat=litti">🔥 Litti</a></li><li><a href="menu.html?cat=thekua">🍪 Thekua</a></li><li><a href="menu.html?cat=nimki">🥨 Nimki</a></li></ul></div>
+        <div class="footer-links"><h4>Company</h4><ul><li><a href="contact.html">Contact</a></li><li><a href="#">About Us</a></li><li><a href="#">Submit a Recipe</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>© 2025 Chakh लो. 🌿 100% Pure Vegetarian. Made with ❤️ and Pure Desi Ghee.</p></div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
